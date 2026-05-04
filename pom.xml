@@ -2,14 +2,13 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>br.com.evandrorenan.learning</groupId>
+    <groupId>br.com.evandrorenan.caa</groupId>
     <artifactId>cobol-abend-analyzer-api</artifactId>
     <packaging>jar</packaging>
     <version>0.0.1-SNAPSHOT</version>
-    <name>Web 3270 Terminal by evandrorenan</name>
-    <description>Web 3270 Terminal by evandrorenan</description>
+    <name>Cobol Abend Analyzer API</name>
+    <description>Cobol Abend Analyzer API by evandrorenan</description>
     <url>https://www.linkedin.com/in/evandrorenan/</url>
-
 
 	    <properties>
         <java.version>21</java.version>
@@ -58,42 +57,6 @@
             <version>${lombok.version}</version><!--$NO-MVN-MAN-VER$ -->
         </dependency>
 
-        <dependency>
-            <groupId>br.com.evandrorenan</groupId>
-            <artifactId>hodmain</artifactId>
-            <version>1</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/src/main/webapp/WEB-INF/lib/hodmain.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>br.com.evandrorenan</groupId>
-            <artifactId>pcseclj</artifactId>
-            <version>1</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/src/main/webapp/WEB-INF/lib/pcseclj.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>br.com.evandrorenan</groupId>
-            <artifactId>CachedAppletInstaller2</artifactId>
-            <version>1</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/src/main/webapp/WEB-INF/lib/CachedAppletInstaller2.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>br.com.evandrorenan</groupId>
-            <artifactId>WSCachedLoader2</artifactId>
-            <version>1</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/src/main/webapp/WEB-INF/lib/WSCachedLoader2.jar</systemPath>
-        </dependency>
-        <dependency>
-            <groupId>br.com.evandrorenan</groupId>
-            <artifactId>WSCachedSupporter2</artifactId>
-            <version>1</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/src/main/webapp/WEB-INF/lib/WSCachedSupporter2.jar</systemPath>
-        </dependency>
-
         <!-- Swagger dependencies -->
 		<dependency>
 			<groupId>org.springdoc</groupId>
@@ -101,39 +64,7 @@
 			<version>${springdoc-openapi-ui.version}</version>
 		</dependency>
 
-		<!-- STOMP message dependencies -->
-        <dependency>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-messaging</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework</groupId>
-            <artifactId>spring-websocket</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.webjars</groupId>
-            <artifactId>webjars-locator-core</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>org.webjars</groupId>
-            <artifactId>sockjs-client</artifactId>
-            <version>1.0.2</version>
-        </dependency>
-        <dependency>
-            <groupId>org.webjars</groupId>
-            <artifactId>stomp-websocket</artifactId>
-            <version>2.3.4</version>
-        </dependency>
-        <dependency>
-            <groupId>org.webjars</groupId>
-            <artifactId>bootstrap</artifactId>
-            <version>5.3.3</version>
-        </dependency>
-
         <!-- Test dependencies -->
-
-
-
         <dependency>
             <groupId>io.rest-assured</groupId>
             <artifactId>spring-mock-mvc</artifactId>
@@ -156,28 +87,7 @@
 
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-security</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-oauth2-resource-server</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-validation</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>com.giffing.bucket4j.spring.boot.starter</groupId>
-            <artifactId>bucket4j-spring-boot-starter</artifactId>
-            <version>0.8.0</version>
-        </dependency>
-
-        <dependency>
-            <groupId>com.github.ben-manes.caffeine</groupId>
-            <artifactId>caffeine</artifactId>
         </dependency>
 
         <dependency>
@@ -204,14 +114,6 @@
         </dependency>
 
         <!-- Observability & Logging -->
-        <dependency>
-            <groupId>io.micrometer</groupId>
-            <artifactId>micrometer-tracing-bridge-otel</artifactId>
-        </dependency>
-        <dependency>
-            <groupId>io.opentelemetry</groupId>
-            <artifactId>opentelemetry-exporter-otlp</artifactId>
-        </dependency>
         <dependency>
             <groupId>net.logstash.logback</groupId>
             <artifactId>logstash-logback-encoder</artifactId>

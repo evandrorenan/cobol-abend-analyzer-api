@@ -2,8 +2,10 @@
 /shelf/
 /workspace.xml
 
+.idea
 .classpath
 .factorypath
 .project
 .settings/org.eclipse.jdt.apt.core.prefs     
 .settings/org.eclipse.jdt.core.prefs
+target
